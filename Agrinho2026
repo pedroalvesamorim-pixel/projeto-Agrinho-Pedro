@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho - Agricultura Sustentável</title>
+    <style>
+        /* Estilos Básicos para o Site */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        nav {
+            background-color: #1b5e20;
+            text-align: center;
+            padding: 0.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-sh<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Agrinho - Agricultura Sustentável</title>
+    <style>
+        /* Estilos Básicos para o Site */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f9f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+
+        nav {
+            background-color: #1b5e20;
+            text-align: center;
+            padding: 0.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2e7d32;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 5px;
+        }
+
+        .grid-praticas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #e8f5e9;
+            padding: 15px;
+            border-left: 5px solid #2e7d32;
+            border-radius: 4px;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Projeto Agrinho 2026</h1>
+        <p>Cultivando o Futuro: Agricultura Sustentável no Ensino Médio</p>
+    </header>
+
+    <nav>
+        <a href="#introducao">Introdução</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#praticas">Práticas</a>
+        <a href="#sobre">Sobre o Projeto</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="introducao">
+            <h2>O que é Agricultura Sustentável?</h2>
+            <p>A agricultura sustentável é um modelo de produção que busca garantir a segurança alimentar das gerações presentes e futuras, minimizando os impactos ambientais, preservando os recursos naturais (como solo e água) e garantindo a viabilidade econômica e a justiça social no campo.</p>
+        </section>
+
+        <section id="pilares">
+            <h2>Os Três Pilares da Sustentabilidade no Campo</h2>
+            <ul>
+                <li><strong>Ambiental:</strong> Preservação da biodiversidade, proteção de nascentes e redução do uso de defensivos químicos.</li>
+                <li><strong>Econômico:</strong> Garantia de que o produtor rural consiga gerar renda e manter sua propriedade ativa a longo prazo.</li>
+                <li><strong>Social:</strong> Valorização do trabalho do homem do campo e melhoria da qualidade de vida nas comunidades rurais.</li>
+            </ul>
+        </section>
+
+        <section id="praticas">
+            <h2>Práticas Essenciais</h2>
+            <p>Conheça algumas técnicas que transformam a produção agrícola em uma aliada da natureza:</p>
+            
+            <div class="grid-praticas">
+                <div class="card">
+                    <h3>Rotação de Culturas</h3>
+                    <p>Alternar diferentes espécies de plantas na mesma área para melhorar a saúde do solo e evitar pragas.</p>
+                </div>
+                <div class="card">
+                    <h3>Uso Inteligente da Água</h3>
+                    <p>Sistemas como a irrigação por gotejamento reduzem o desperdício, levando a água direto à raiz da planta.</p>
+                </div>
+                <div class="card">
+                    <h3>Adubação Orgânica</h3>
+                    <p>Utilização de restos de plantas e esterco animal para nutrir a terra sem depender de fertilizantes sintéticos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre o Nosso Projeto</h2>
+            <p>Este site foi desenvolvido como parte do projeto para o Concurso Agrinho, com o objetivo de conscientizar a comunidade escolar sobre a importância de apoiar pequenos produtores locais e adotar hábitos de consumo mais conscientes.</p>
+            <blockquote>
+                <em>"Cuidar da terra não é apenas uma escolha, é garantir o nosso amanhã."</em>
+            </blockquote>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Desenvolvido por Alunos do Ensino Médio</p>
+    </footer>
+
+</body>
+</html>adow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #2e7d32;
+            border-bottom: 2px solid #81c784;
+            padding-bottom: 5px;
+        }
+
+        .grid-praticas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #e8f5e9;
+            padding: 15px;
+            border-left: 5px solid #2e7d32;
+            border-radius: 4px;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Projeto Agrinho 2026</h1>
+        <p>Cultivando o Futuro: Agricultura Sustentável no Ensino Médio</p>
+    </header>
+
+    <nav>
+        <a href="#introducao">Introdução</a>
+        <a href="#pilares">Pilares</a>
+        <a href="#praticas">Práticas</a>
+        <a href="#sobre">Sobre o Projeto</a>
+    </nav>
+
+    <div class="container">
+        
+        <section id="introducao">
+            <h2>O que é Agricultura Sustentável?</h2>
+            <p>A agricultura sustentável é um modelo de produção que busca garantir a segurança alimentar das gerações presentes e futuras, minimizando os impactos ambientais, preservando os recursos naturais (como solo e água) e garantindo a viabilidade econômica e a justiça social no campo.</p>
+        </section>
+
+        <section id="pilares">
+            <h2>Os Três Pilares da Sustentabilidade no Campo</h2>
+            <ul>
+                <li><strong>Ambiental:</strong> Preservação da biodiversidade, proteção de nascentes e redução do uso de defensivos químicos.</li>
+                <li><strong>Econômico:</strong> Garantia de que o produtor rural consiga gerar renda e manter sua propriedade ativa a longo prazo.</li>
+                <li><strong>Social:</strong> Valorização do trabalho do homem do campo e melhoria da qualidade de vida nas comunidades rurais.</li>
+            </ul>
+        </section>
+
+        <section id="praticas">
+            <h2>Práticas Essenciais</h2>
+            <p>Conheça algumas técnicas que transformam a produção agrícola em uma aliada da natureza:</p>
+            
+            <div class="grid-praticas">
+                <div class="card">
+                    <h3>Rotação de Culturas</h3>
+                    <p>Alternar diferentes espécies de plantas na mesma área para melhorar a saúde do solo e evitar pragas.</p>
+                </div>
+                <div class="card">
+                    <h3>Uso Inteligente da Água</h3>
+                    <p>Sistemas como a irrigação por gotejamento reduzem o desperdício, levando a água direto à raiz da planta.</p>
+                </div>
+                <div class="card">
+                    <h3>Adubação Orgânica</h3>
+                    <p>Utilização de restos de plantas e esterco animal para nutrir a terra sem depender de fertilizantes sintéticos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre">
+            <h2>Sobre o Nosso Projeto</h2>
+            <p>Este site foi desenvolvido como parte do projeto para o Concurso Agrinho, com o objetivo de conscientizar a comunidade escolar sobre a importância de apoiar pequenos produtores locais e adotar hábitos de consumo mais conscientes.</p>
+            <blockquote>
+                <em>"Cuidar da terra não é apenas uma escolha, é garantir o nosso amanhã."</em>
+            </blockquote>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Projeto Agrinho - Desenvolvido por Alunos do Ensino Médio</p>
+    </footer>
+
+</body>
+</html>
